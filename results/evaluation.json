@@ -1,0 +1,47 @@
+{
+  "thermal_echo": {
+    "agent_name": "ThermalEcho",
+    "n_episodes": 5,
+    "mean_survival_steps": 303.6,
+    "std_survival_steps": 1.4966629547095767,
+    "mean_survival_time_s": 1214.4,
+    "mean_quality_mbps": 2.2312006400968665,
+    "mean_rebuffer_s": 31.76920401259783,
+    "mean_temperature": 43.493625356907934,
+    "mean_max_temperature": 51.87060100396296,
+    "mean_heating_wall_violations": 0.0,
+    "mean_final_battery_soc": 0.8693135259271353,
+    "thermal_shutdown_rate": 0.0,
+    "video_complete_rate": 1.0
+  },
+  "deep_e": {
+    "agent_name": "Deep-E",
+    "n_episodes": 5,
+    "mean_survival_steps": 304.0,
+    "std_survival_steps": 1.8973665961010275,
+    "mean_survival_time_s": 1216.0,
+    "mean_quality_mbps": 3.679603373508683,
+    "mean_rebuffer_s": 35.47219982220751,
+    "mean_temperature": 46.87251004147549,
+    "mean_max_temperature": 55.50137038782649,
+    "mean_heating_wall_violations": 0.0,
+    "mean_final_battery_soc": 0.8295470871008837,
+    "thermal_shutdown_rate": 0.0,
+    "video_complete_rate": 1.0
+  },
+  "bola": {
+    "agent_name": "BOLA",
+    "n_episodes": 5,
+    "mean_survival_steps": 228.6,
+    "std_survival_steps": 8.284926070883193,
+    "mean_survival_time_s": 914.4,
+    "mean_quality_mbps": 10.82373492830001,
+    "mean_rebuffer_s": 24.31466714352423,
+    "mean_temperature": 52.02754393128963,
+    "mean_max_temperature": 70.10506117602186,
+    "mean_heating_wall_violations": 62.0,
+    "mean_final_battery_soc": 0.7215380454846752,
+    "thermal_shutdown_rate": 1.0,
+    "video_complete_rate": 0.0
+  }
+}

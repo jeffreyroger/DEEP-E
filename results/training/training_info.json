@@ -1,0 +1,12 @@
+{
+  "total_timesteps": 100000,
+  "training_time_seconds": 65.571313,
+  "seed": 42,
+  "n_envs": 4,
+  "best_mean_temp": 46.520692312334134,
+  "config": {
+    "T_ambient": 32.0,
+    "k_dec": 0.85,
+    "P_radio": 3.5
+  }
+}

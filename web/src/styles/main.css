@@ -1,0 +1,88 @@
+:root {
+    /* Primary Payload */
+    --color-primary: #00F0FF;
+    /* Cyber Cyan */
+    --color-secondary: #7000FF;
+    /* Deep Violet */
+    --color-accent: #00E676;
+    /* Safe Green */
+
+    /* Signals */
+    --color-danger: #FF2A6D;
+    --color-warning: #FFD600;
+
+    /* Surfaces */
+    --bg-deep: #050510;
+    --bg-glass: rgba(20, 20, 35, 0.7);
+    --bg-panel: rgba(30, 30, 50, 0.5);
+
+    /* Text */
+    --text-primary: #FFFFFF;
+    --text-secondary: #A0A0B0;
+    --text-muted: #606070;
+
+    /* Layout */
+    --max-width: 1200px;
+    --radius: 16px;
+    --font-heading: 'Plus Jakarta Sans', system-ui, sans-serif;
+    --font-body: 'Inter', system-ui, sans-serif;
+    --font-mono: 'JetBrains Mono', monospace;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: var(--bg-deep);
+    color: var(--text-primary);
+    font-family: var(--font-body);
+    line-height: 1.6;
+    overflow-x: hidden;
+    background-image:
+        radial-gradient(circle at 10% 20%, rgba(112, 0, 255, 0.1) 0%, transparent 40%),
+        radial-gradient(circle at 90% 50%, rgba(0, 240, 255, 0.1) 0%, transparent 40%);
+}
+
+h1,
+h2,
+h3,
+h4 {
+    font-family: var(--font-heading);
+    font-weight: 700;
+    line-height: 1.2;
+}
+
+.container {
+    max-width: var(--max-width);
+    margin: 0 auto;
+    padding: 0 24px;
+}
+
+/* Utilities */
+.glass {
+    background: var(--bg-glass);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: var(--radius);
+}
+
+.text-gradient {
+    background: linear-gradient(135deg, var(--color-primary), var(--color-secondary));
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.glow-text {
+    text-shadow: 0 0 20px rgba(0, 240, 255, 0.5);
+}
+
+/* ABR Charts Customization */
+.recharts-cartesian-grid-horizontal line,
+.recharts-cartesian-grid-vertical line {
+    stroke: rgba(255, 255, 255, 0.1);
+}
